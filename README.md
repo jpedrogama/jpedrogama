@@ -1,13 +1,14 @@
-## Olá, Sou João Pedro
+## Olá, eu sou João Pedro 👋
 
-![](https://visitor-badge.glitch.me/badge?page_id=jpedrogama.jpedrogama)
+![](https://komarev.com/ghpvc/?username=jpedrogama&style=flat-square&color=blue)
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jpedrogama&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jpedrogama&layout=compact&langs_count=7&theme=dark"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jpedrogama&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jpedrogama&layout=compact&langs_count=7&theme=dark&hide_border=true"/>
 </div>
-  
-  ##
-  
-- 🔭 Atualmente trabalho com Flutter
-- 🌱 Estudando Android, Swift, Node.JS, GO e outras modinhas
+
+---
+
+### Sobre mim
+- 🔭 Atualmente trabalho com **Flutter**
+- 🌱 Estudando **Android**, **Swift**, **Node.js**, **Go** e outras modinhas 😄
